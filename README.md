@@ -1,17 +1,23 @@
-# capstone_katalog
+# Capstone Katalog
 
-A new Flutter project.
+Aplikasi katalog produk berbasis Flutter. Proyek capstone Pemrograman Mobile, Informatika, Universitas Muhammadiyah Sidoarjo.
 
-## Getting Started
+## Status
 
-This project is a starting point for a Flutter application.
+**Sprint 1: rangka awal aplikasi katalog.
 
-A few resources to get you started if this is your first Flutter project:
+| Fitur | Sprint 1 |
+| :--- | :--- |
+| Daftar, login, logout | Tampilan dan validasi form |
+| Katalog, kategori, pencarian | Berjalan dengan data lokal |
+| Detail produk | Tampilan deskripsi dan harga |
+| Favorit | Berjalan selama aplikasi terbuka |
+| Keranjang | Tambah, ubah jumlah, hapus |
+| Riwayat pesanan | Data contoh |
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Tim
+- `zianisa`
+- `Apriza80`
+- `emiliavegaa`
+- `sadra26`
+- `rafi135`
